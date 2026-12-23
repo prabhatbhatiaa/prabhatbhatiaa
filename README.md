@@ -43,7 +43,7 @@ prabhat@arch:~$ ls -la ./projects
 
 <div align="center">
 
-| Project | Description | Domain | Tech | Stars |
+| Project | Description | Domain | TecH | Stars |
 | :--| :-- | :-- | :-- | :-: |
 | **[Credlytic](https://github.com/prabhatbhatiaa/Credlytic_v1)** | Tamper proof academic certificates as NFTs on Aptos, with portals for universities and students | Blockchain | HTML · CSS · JS · Aptos SDK| [![stars](https://img.shields.io/github/stars/prabhatbhatiaa/Credlytic_v1?logo=github&labelColor=0d1117&color=00ff41&style=flat-square)](https://github.com/prabhatbhatiaa/Credlytic_v1) |
 | **[Authentra](https://github.com/prabhatbhatiaa/Authentra)** | Blockchain-based platform for identity, access control and digital asset management | Blockchain · RBAC | MERN · Aptos SDK | [![stars](https://img.shields.io/github/stars/prabhatbhatiaa/Authentra?logo=github&labelColor=0d1117&color=00ff41&style=flat-square)](https://github.com/prabhatbhatiaa/Authentra) |
