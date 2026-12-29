@@ -23,7 +23,7 @@ prabhat@arch:~$ cat profile.json
 ```json
 {
   "name":     "Prabhat Bhatia",
-  "role":     "Student Majoring In Cybersecurity",
+  "role":     "CyberSecurity Sophomore",
   "location": "New Delhi, India",
   "focus":    ["Cybersecurity", "Blockchain", "Data Science"],
   "building": ["Prysm", "Authentra", "Kex", "SevaSetu"],
