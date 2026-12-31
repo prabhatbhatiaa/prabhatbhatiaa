@@ -29,7 +29,7 @@ prabhat@arch:~$ cat profile.json
   "focus":    ["Cybersecurity", "Blockchain", "Data Science"],
   "building": ["Prysm", "Authentra", "Kex", "SevaSetu"],
   "stack":    ["Python", "Node.js", "C++", "TypeScript", "React"],
-  "motto":    "The more you larp, the less you LARP",
+  "motto":    "The more you larp, the less you larp",
   "fun_fact": "Firefox's logo is a red panda, not a fox."
 }
 ```
